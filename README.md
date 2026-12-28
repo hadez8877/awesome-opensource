@@ -548,6 +548,7 @@
 
 ### Communication & Support
 
+- [Alook](https://github.com/alookai/alook) - Open-source (Apache-2.0) multiplayer team and community chat workspace with zero per-seat fees that works standalone or with local coding agents.
 - [Chatwoot](https://github.com/chatwoot/chatwoot) - Customer engagement and support platform with live chat and omnichannel inboxes.
 - [Formbricks](https://github.com/formbricks/formbricks) - Open-source experience management and product feedback platform.
 - [Papercups](https://github.com/papercups-io/papercups) - Open-source live chat and customer messaging platform.
