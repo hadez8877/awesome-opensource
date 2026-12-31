@@ -433,6 +433,7 @@
 - [Arkenfox user.js](https://github.com/arkenfox/user.js) - Hardened Firefox configuration focused on privacy and security.
 - [GrapheneOS](https://github.com/GrapheneOS/platform_manifest) - Privacy and security-focused Android-based mobile operating system.
 - [OpenSnitch](https://github.com/evilsocket/opensnitch) - Application firewall and outbound connection monitor for Linux.
+- [PDF Redaction & Metadata Leak Checker](https://github.com/Sophon-LLC/office-pdf-local-fidelity-benchmark) - Zero-upload MIT CLI, browser checker, and 25-fixture diagnostic suite for auditing PDF redaction text leaks, XMP/Info metadata, and incremental-save revisions.
 - [Tor](https://github.com/torproject/tor) - Anonymous overlay network for protecting privacy and resisting surveillance.
 
 ### Reverse Engineering & Pentesting
